@@ -1,10 +1,11 @@
 module vegeta-parser
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/montanaflynn/stats v0.7.1
 	github.com/tsenart/vegeta/v12 v12.11.0
+	golang.org/x/image v0.38.0
 	gonum.org/v1/plot v0.13.0
 )
 
@@ -19,8 +20,7 @@ require (
 	github.com/josharian/intern v1.0.0 // indirect
 	github.com/mailru/easyjson v0.7.7 // indirect
 	github.com/rs/dnscache v0.0.0-20211102005908-e0241e321417 // indirect
-	golang.org/x/image v0.7.0 // indirect
 	golang.org/x/net v0.12.0 // indirect
-	golang.org/x/sync v0.3.0 // indirect
-	golang.org/x/text v0.11.0 // indirect
+	golang.org/x/sync v0.20.0 // indirect
+	golang.org/x/text v0.35.0 // indirect
 )
